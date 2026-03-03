@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             header("Location: /login");
             exit();
         }
-        $_SESSION['auth'] = $usuario;
+        $_SESSION['auth'] = $user;
         flash()->push('mensagem', "Seja bem-vindo " . $user->name . "!");
         header("Location: /");
         exit();

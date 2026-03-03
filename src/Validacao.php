@@ -44,13 +44,6 @@ class Validacao
         }
     }
 
-    private function confirmed($campo, $valor, $valorDeConfirmacao)
-    {
-        if ($valorDeConfirmacao != $valor) {
-            $this->validacoes[] = "O $campo de confirmação não confere";
-        }
-    }
-
     public function naoPassou()
     {
         return sizeof($this->validacoes) > 0;
