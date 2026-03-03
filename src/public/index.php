@@ -1,6 +1,7 @@
 <?php
 
 require "../models/User.php";
+require "../models/Movie.php";
 
 session_start();
 
